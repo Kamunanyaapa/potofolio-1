@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nama Kamu | Portofolio</title>
+<meta name="description" content="Portofolio Nama Kamu, mahasiswa Sistem Informasi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+
+<header>
+  <a href="#beranda" class="logo">NK.</a>
+  <nav id="nav" aria-label="Navigasi utama">
+    <ul>
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#pendidikan">Pendidikan</a></li>
+      <li><a href="#keahlian">Keahlian</a></li>
+      <li><a href="#proyek">Proyek</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+  </nav>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+</header>
+
+<main>
+  <!-- BERANDA -->
+  <div class="hero" id="beranda">
+    <div class="wrap">
+      <div class="badge"><span class="dot"></span>Terbuka untuk magang dan kolaborasi</div>
+      <h1>Hai, saya<br><span class="grad">Danniel.</span></h1>
+      <p class="typing"><span id="typed"></span><span class="cursor"></span></p>
+      <p class="lead">Mahasiswa Teknik Informatika dengan minat pada pengembangan web dan pengelolaan server game FiveM, dari konfigurasi hingga pembuatan script.</p>
+      <div class="btns">
+        <a class="btn main" href="#proyek">Lihat proyek</a>
+        <a class="btn alt" href="#kontak">Hubungi saya</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- TENTANG -->
+  <section id="tentang">
+    <div class="wrap">
+      <h2 class="title reveal">Tentang saya</h2>
+      <p class="sub reveal">Sedikit cerita tentang siapa saya dan apa yang sedang saya pelajari.</p>
+      <div class="bento">
+        <div class="card b-photo reveal">
+          <img src="Foto/andalan.jpeg" alt="andalan">
+        </div>
+        <div class="card b-text reveal">
+          <p>Saya Danniel Sanda Toding, mahasiswa semester 3 Teknik Informatika di Universitas Kristen Indonesia Paulus, Makassar. Saya suka belajar hal baru, terutama soal teknologi dan desain.</p>
+          <p>Saya aktif di organisasi kampus dan sering mengerjakan proyek kelompok. Dari sana saya belajar bekerja sama, mengatur waktu, dan menyampaikan ide dengan jelas.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PENDIDIKAN -->
+  <section id="pendidikan">
+    <div class="wrap">
+      <h2 class="title reveal">Pendidikan</h2>
+      <p class="sub reveal">Perjalanan belajar saya sejauh ini.</p>
+      <div class="timeline">
+        <div class="card edu reveal">
+          <span class="yr">2025 - sekarang</span>
+          <div><h3>S1 Teknik Informatika</h3><p>Universitas Kristen Indonesia Paulus</p></div>
+        </div>
+        
+        <div class="card edu reveal">
+          <span class="yr">2023 - 2025</span>
+          <div><h3>SMA Negeri 1 Manokwari </h3><p>Kurikulum Merdeka.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEAHLIAN -->
+  <section id="keahlian">
+    <div class="wrap">
+      <h2 class="title reveal">Keahlian</h2>
+      <p class="sub reveal">Alat dan kemampuan yang saya gunakan sehari-hari.</p>
+    </div>
+    <div class="marquee reveal" aria-hidden="true">
+      <div class="track">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>HeidiSQL</span><span>Lua</span><span>Git</span>
+        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>HeidiSQL</span><span>Lua</span><span>Git</span>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="chips reveal">
+        <span>HTML dan CSS</span><span>JavaScript dasar</span><span>HeidiSQL</span>
+        <span>Open IV</span><span>Kerja sama tim</span><span>Public speaking</span><span>Lua</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROYEK -->
+  <section id="proyek">
+    <div class="wrap">
+      <h2 class="title reveal">Proyek</h2>
+      <p class="sub reveal">Beberapa karya yang paling saya banggakan.</p>
+      <div class="projects">
+        <article class="card project reveal">
+          <div class="thumb"><img src="Foto/1.webp" alt="Server"></div>
+          <h3>Server FiveM</h3>
+          <p>Belajar Berkerja sama dengan team memperbaiki bug yang ada dan membangun relasi </p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Lua</span></div>
+       
+        </article>
+        <article class="card project reveal">
+          <div class="thumb"><img src="Foto/2.png" alt="data base"></div>
+          <h3>Sistem Data Player </h3>
+          <p>Mengatur data player dan memantau agar tidak terjadinya kecurangan. Saya merancang tabel dan relasi basis datanya.</p>
+          <div class="tags"><span>HeidiSQL</span><span>MySQL</span></div>
+      
+        </article>
+        <article class="card project reveal">
+          <div class="thumb"><img src="Foto/Vest_Template.png" alt="openiv"></div>
+          <h3>Desain 3D</h3>
+          <p>Membuat baju untuk di masukkan ke dalam server biasa untuk gabut saja .</p>
+          <div class="tags"><span>adobe photoshop</span><span>Desain grafis</span></div>
+
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAK -->
+  <section id="kontak">
+    <div class="wrap">
+      <div class="card contact-card reveal">
+        <h2>Punya ide?<br><span class="grad">Ayo ngobrol.</span></h2>
+        <p>Terbuka untuk magang, kolaborasi, atau sekadar berkenalan. Kirim pesan kapan saja.</p>
+        
+        <div class="social">
+          <a href="https://discord.com/users/677850993274257409" target="_blank" rel="noopener">Discord</a>
+          <a href="https://discord.gg/79gZbewHSf" target="_blank" rel="noopener">Grup Discrod</a>
+          <a href="https://www.instagram.com/dannielst._?jplx=MWMwaTZvMGp0c2hmNA%3D%3D&utm_source=qr" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>&copy; <span id="tahun">2026</span> Danniel. Seluruh hak cipta dilindungi.</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
